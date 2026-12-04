@@ -26,6 +26,7 @@ Cílem hráče je překonávat svá osobní maxima (High Scores), udržovat konz
 ## Chystané použité technologie
 *   **Herní Engine:**  Godot.
 *   **Zápis:**         Markdown.
+*   **Ukládání dat**   Pro ukládání výsledků hráče bude využito Web Storage API (localStorage). Aplikace umožní ukládat dosažená skóre, přesnost střelby a historii tréninků bez nutnosti externí databáze.
 
 ## Hypotézy (k potvrzení/vyvrácení po releasu)
 1. **Hypotéza o náročnosti režimů:** Z dostupných herních režimů bude nejnáročnější režim "Micro-adjustments". Očekávám, že v tomto režimu dosáhnou hráči plošně nejnižší průměrné přesnosti (accuracy) ve srovnání s režimem "Gridshot", protože vyžaduje mnohem jemnější motoriku myši, na kterou běžní uživatelé nejsou zvyklí.
