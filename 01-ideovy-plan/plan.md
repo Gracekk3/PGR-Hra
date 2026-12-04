@@ -3,7 +3,7 @@
 ## Formální Název projektu
 **ForgeAim** 
 
-## Marketingový úvodník
+## Marketingový tah
 Posuň své mechanické limity na maximum. ForgeAim je ultimátní tréninkový nástroj navržený pro hráče taktických FPS her, kteří chtějí dominovat v duelech. Ať už potřebuješ zahřát zápěstí před rankedem, nebo dlouhodobě trénovat micro-adjustments a tracking, ForgeAim ti poskytne čisté, plynulé a analytické prostředí, kde se každé kliknutí počítá. Trénuj chytřeji, trefuj rychleji.
 
 ## Popis hry
