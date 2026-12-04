@@ -24,7 +24,7 @@ Cílem hráče je překonávat svá osobní maxima (High Scores), udržovat konz
 **Audio:** Ostrá, uspokojující zvuková odezva (hit sound) při každém úspěšném zničení terče, která psychologicky odměňuje hráče. Žádná rušivá hudba během tréninku.
 
 ## Chystané použité technologie
-*   **Herní Engine:** Unity (využití jazyka C# pro skriptování herní logiky a pohybu terčů) *nebo* Godot.
+*   **Herní Engine:**  Godot.
 *   **Ukládání dat:** Online SQL databáze napojená přes jednoduchý PHP backend. Slouží pro odesílání skóre ze hry a stahování aktuálního online žebříčku
 
 ## Hypotézy (k potvrzení/vyvrácení po releasu)
