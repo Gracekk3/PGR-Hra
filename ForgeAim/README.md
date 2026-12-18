@@ -1,5 +1,7 @@
 # ForgeAim
 
+**[Hrát ForgeAim online →](https://gracekk3.github.io/PGR-Hra/)**
+
 [← Zpět do repozitáře](../README.md) · [Ideový plán](../01-ideovy-plan/README.md)
 
 ## Projektová dokumentace

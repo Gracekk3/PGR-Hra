@@ -6,6 +6,8 @@ ForgeAim je 3D tréninková hra z pohledu první osoby. Krátké scénáře proc
 
 [← Hlavní stránka repozitáře](../README.md) · [Otevřít hru ForgeAim](../ForgeAim/README.md)
 
+**[Hrát ForgeAim online →](https://gracekk3.github.io/PGR-Hra/)**
+
 ## Vyber dokument
 
 | Dokument | Otevřít | Najdeš v něm |

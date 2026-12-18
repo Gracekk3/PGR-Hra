@@ -4,7 +4,9 @@
 
 ForgeAim je tréninkový projekt pro hráče taktických FPS. Zaměřuje se na přesnost, rychlé přenášení zaměřovače a sledování pohyblivých cílů. Projekt je navržený jako svižná tréninková smyčka s lokální historií výsledků.
 
-> **Spustit hru:** [Otevřít projekt ForgeAim →](ForgeAim/README.md)
+> **Hrát online:** [Spustit ForgeAim v prohlížeči →](https://gracekk3.github.io/PGR-Hra/)
+>
+> **Otevřít projekt:** [Zdrojové soubory ForgeAim →](ForgeAim/README.md)
 >
 > **Dokumentace:** [Otevřít ideový plán a rozcestník →](01-ideovy-plan/README.md)
 
@@ -47,6 +49,8 @@ PGR-Hra/
 Tréninkové scénáře pokrývají **Gridshot**, **Tracking**, **Micro-adjustments** a další varianty flickingu a pohybu cíle. Po kole hráč sleduje skóre a přesnost a může porovnat svůj výkon s předchozími pokusy. Vlastní bodové hranice pro ranky jsou součástí herního návrhu a nepředstavují hodnocení účtu ve Valorantu.
 
 Projekt otevřeš v Godotu přes soubor `ForgeAim/project.godot`; praktický návod je v [README hry](ForgeAim/README.md). Podrobnosti o aktuální implementaci a milnících najdeš také v [průběžné dokumentaci](01-ideovy-plan/dokumentace-kapitoly-1-6.md).
+
+Webová verze se při změně zdrojů hry automaticky znovu sestaví a zveřejní na [GitHub Pages](https://gracekk3.github.io/PGR-Hra/).
 
 ---
 
