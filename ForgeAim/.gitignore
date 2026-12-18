@@ -1,8 +1,0 @@
-# Godot editor cache
-.godot/
-
-# Generated translations
-*.translation
-
-# Local web export output (see export_presets.cfg)
-build/
