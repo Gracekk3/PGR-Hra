@@ -1,9 +1,21 @@
 # ForgeAim — průběžná projektová dokumentace
 
-Stav k 18. prosinci 2026  
-Verze projektu 0.1 Alpha  
-Engine Godot 4.7.2, renderer Compatibility
+<a id="forgeaim-dokumentace"></a>
 
+[← Rozcestník projektu](README.md) · [Ideový plán](plan.md)
+
+**Stav k 18. prosinci 2026 · Verze 0.1 Alpha · Godot 4.7.2 · renderer Compatibility**
+
+## Obsah
+
+1. [Koncepce a proveditelnost](#kapitola-1)
+2. [Game design a pravidla](#kapitola-2)
+3. [Vizuální a zvukové řešení](#kapitola-3)
+4. [Architektura a ukládání](#kapitola-4)
+5. [Stav hratelného jádra Alpha](#stav-alpha)
+6. [Milníky, ověření a hypotézy](#kapitola-6)
+
+<a id="kapitola-1"></a>
 ## 1. Koncepce a proveditelnost
 
 ### Námět
@@ -26,6 +38,7 @@ Hra nepočítá fyzikální kolize mezi projektily a terči. Zásah se vyhodnot�
 
 První funkční verze obsahuje pohyb kamery myší, zásahy kliknutím, sledování terče, základní menu, časový limit, pauzu a obrazovku výsledků. Hráč zůstává na místě a míří otáčením kamery. Pohyb postavy ani další interakce se světem do zvolené herní smyčky nepatří.
 
+<a id="kapitola-2"></a>
 ## 2. Game design a pravidla
 
 ### Herní smyčka
@@ -64,6 +77,7 @@ V klikacích úlohách se přesnost počítá jako počet zásahů dělený poč
 
 Rank se počítá samostatně pro každou úlohu podle skóre jednoho kola. Stupně Iron až Immortal mají tři divize. Radiant je samostatná nejvyšší hodnost. Bodové hranice jsou nastavené pro ForgeAim a nepředstavují hodnocení hráčského účtu ve Valorantu.
 
+<a id="kapitola-3"></a>
 ## 3. Vizuální a zvukové řešení
 
 ### Vizuální pravidla
@@ -80,6 +94,7 @@ Při zásahu hra přehraje krátký procedurálně vytvořený tón. Hráč mů�
 
 Pro vývoj a sestavení se používá Godot Engine 4.7.2. K hraní je potřeba počítač s myší a grafickým ovladačem podporujícím vykreslování Compatibility. Přesné minimální požadavky na výkon nebyly měřené.
 
+<a id="kapitola-4"></a>
 ## 4. Architektura a ukládání
 
 Soubor main.tscn spouští hlavní scénu. Skript main.gd spravuje obrazovky hry, herní kolo, cíle, skóre a ukládání dat. Další skripty oddělují kreslení zaměřovače, rankových odznaků, náhledů úloh, grafů a zvukové animace. Shadery zajišťují pozadí lobby a vizuální styl rozhraní.
@@ -88,6 +103,7 @@ Při zásahu se směr pohledu porovná s polohou každé koule. Klikací scéná
 
 Každý výsledek obsahuje název režimu indexovaný jeho pořadím v projektu, skóre, přesnost, datum, údaje o zásazích a šest časových úseků. Při změně pořadí režimů je třeba zachovat kompatibilitu s již uloženou historií.
 
+<a id="stav-alpha"></a>
 ## 5. Stav hratelného jádra Alpha
 
 ### Implementováno
@@ -109,6 +125,7 @@ Každý výsledek obsahuje název režimu indexovaný jeho pořadím v projektu,
 - Vyzkoušet sestavení na cílovém počítači a webový export v běžném prohlížeči.
 - Nasbírat skutečné výsledky pro obě hypotézy. Testovací záznamy z vývoje se za uživatelský výzkum nepovažují.
 
+<a id="kapitola-6"></a>
 ## 6. Milníky, ověření a hypotézy
 
 ### Fáze 1 — říjen až listopad 2026
@@ -141,3 +158,7 @@ Kontrolní milník Alpha lze předvést na desktopu spuštěním projektu v Godo
 2. **Časový stres.** Přesnost v posledních deseti sekundách bude nižší než v první polovině kola. Výsledková obrazovka a historie zobrazují obě období. Pro výpočet je potřeba dostatek pokusů a zaznamenání počtu kliknutí v obou intervalech.
 
 Dosavadní implementace umožňuje hypotézy měřit. Sama o sobě je nepotvrzuje ani nevyvrací.
+
+---
+
+[↑ Zpět na začátek](#forgeaim-dokumentace) · [← Zpět na rozcestník](README.md)
