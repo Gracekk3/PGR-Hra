@@ -103,54 +103,7 @@ Při zásahu se směr pohledu porovná s polohou každé koule. Klikací scéná
 
 Každý výsledek obsahuje název režimu indexovaný jeho pořadím v projektu, skóre, přesnost, datum, údaje o zásazích a šest časových úseků. Při změně pořadí režimů je třeba zachovat kompatibilitu s již uloženou historií.
 
-<a id="stav-alpha"></a>
-## 5. Stav hratelného jádra Alpha
 
-### Implementováno
-
-- Spustitelná 3D aréna s kamerou a základní hratelnou smyčkou.
-- Devět scénářů ve skupinách Basics, Flicking a Motion.
-- Šest playlistů, pauza, dokončení kola a opakování úlohy.
-- Výsledková obrazovka s přesností, skóre, rankem a grafy.
-- Historie kol a předvoleb uložená lokálně.
-- Lobby a rozhraní nastavení s náhledem.
-- Procedurální zvuk zásahu a uživatelsky upravitelný zaměřovač.
-- Připravený exportní profil pro webovou verzi.
-
-### Zbývající práce pro prezentaci Alpha
-
-- Ověřit bodové hranice a rychlosti terčů s hráči. Současné hodnoty jsou první návrh, ne výsledky uživatelského testování.
-- Doplnit ruční skici nebo jejich digitální náhradu do příloh dokumentace.
-- Zaznamenat pracovní hudební motiv a samostatný zvukový vzorek, pokud je vyžaduje prezentace projektu.
-- Vyzkoušet sestavení na cílovém počítači a webový export v běžném prohlížeči.
-- Nasbírat skutečné výsledky pro obě hypotézy. Testovací záznamy z vývoje se za uživatelský výzkum nepovažují.
-
-<a id="kapitola-6"></a>
-## 6. Milníky, ověření a hypotézy
-
-### Fáze 1 — říjen až listopad 2026
-
-| Položka | Stav |
-| --- | --- |
-| Volba enginu a 3D přístupu | Splněno, Godot 4 a 3D kamera |
-| Základní herní koncepce a pravidla | Rozpracováno v této dokumentaci |
-| Technologický prototyp míření a zásahů | Implementováno |
-| Funkční menu a pracovní grafika | Implementováno, průběžně vylepšeno |
-| Ruční skici a formální schválení koncepce | Zatím nedoloženo |
-
-### Fáze 2 — prosinec 2026
-
-| Položka | Stav |
-| --- | --- |
-| Hratelná smyčka | Implementována |
-| Základní UI a výsledky | Implementováno |
-| Vlastní vizuální prvky | Implementovány pomocí shaderů a skriptů |
-| Pracovní odezva zásahu | Implementována procedurálně |
-| Hudební motiv a nahraný zvuk | Zatím nedoloženo |
-| Vyvážení úloh hráčským testováním | Zatím neověřeno |
-| Průběžná dokumentace kapitol 1–6 | Zpracována v tomto souboru |
-
-Kontrolní milník Alpha lze předvést na desktopu spuštěním projektu v Godotu. Zásah se vyhodnocuje matematickým testem zamíření a rozměru cíle. Projekt tedy obsahuje funkční detekci zásahu, ne fyzikální kolizní systém.
 
 ### Hypotézy po releasu
 
