@@ -6,8 +6,6 @@ ForgeAim je tréninkový projekt pro hráče taktických FPS. Zaměřuje se na p
 
 > **Hrát online:** [Spustit ForgeAim v prohlížeči →](https://gracekk3.github.io/PGR-Hra/)
 >
-> **Otevřít projekt:** [Zdrojové soubory ForgeAim →](ForgeAim/README.md)
->
 > **Dokumentace:** [Otevřít ideový plán a rozcestník →](01-ideovy-plan/README.md)
 
 ## Rychlý přehled
