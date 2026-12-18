@@ -4,7 +4,7 @@
 
 ForgeAim je 3D tréninková hra z pohledu první osoby. Krátké scénáře procvičují flicking, tracking a přesné micro-adjustments. Cílem je rychlá, čitelná a opakovatelná tréninková smyčka s přehledem výsledků.
 
-[← Hlavní stránka repozitáře](../README.md)
+[← Hlavní stránka repozitáře](../README.md) · [Otevřít hru ForgeAim](../ForgeAim/README.md)
 
 ## Vyber dokument
 

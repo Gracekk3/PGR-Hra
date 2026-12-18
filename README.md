@@ -4,7 +4,9 @@
 
 ForgeAim je tréninkový projekt pro hráče taktických FPS. Zaměřuje se na přesnost, rychlé přenášení zaměřovače a sledování pohyblivých cílů. Projekt je navržený jako svižná tréninková smyčka s lokální historií výsledků.
 
-> **Začni zde:** [Otevřít ideový plán a rozcestník projektu →](01-ideovy-plan/README.md)
+> **Spustit hru:** [Otevřít projekt ForgeAim →](ForgeAim/README.md)
+>
+> **Dokumentace:** [Otevřít ideový plán a rozcestník →](01-ideovy-plan/README.md)
 
 ## Rychlý přehled
 
@@ -19,6 +21,7 @@ ForgeAim je tréninkový projekt pro hráče taktických FPS. Zaměřuje se na p
 
 | Sekce | Co obsahuje |
 |---|---|
+| [Hra ForgeAim](ForgeAim/README.md) | Popis ovládání, režimů, nastavení a spuštění projektu v Godotu |
 | [Ideový plán](01-ideovy-plan/plan.md) | Námět, herní smyčku, režimy, vizuální a zvukový směr a hypotézy |
 | [Kapitoly 1–6](01-ideovy-plan/dokumentace-kapitoly-1-6.md) | Proveditelnost, game design, vizuál, architekturu, Alpha stav a milníky |
 | [Přehled složky](01-ideovy-plan/README.md) | Navigaci a stručný přehled dokumentace projektu |
@@ -28,6 +31,11 @@ ForgeAim je tréninkový projekt pro hráče taktických FPS. Zaměřuje se na p
 ```text
 PGR-Hra/
 ├── README.md
+├── ForgeAim/
+│   ├── project.godot
+│   ├── main.tscn
+│   ├── main.gd
+│   └── ...
 └── 01-ideovy-plan/
     ├── README.md
     ├── plan.md
@@ -38,7 +46,7 @@ PGR-Hra/
 
 Tréninkové scénáře pokrývají **Gridshot**, **Tracking**, **Micro-adjustments** a další varianty flickingu a pohybu cíle. Po kole hráč sleduje skóre a přesnost a může porovnat svůj výkon s předchozími pokusy. Vlastní bodové hranice pro ranky jsou součástí herního návrhu a nepředstavují hodnocení účtu ve Valorantu.
 
-Podrobnosti o aktuální implementaci, ovládání a zbývající práci jsou v [průběžné dokumentaci](01-ideovy-plan/dokumentace-kapitoly-1-6.md).
+Projekt otevřeš v Godotu přes soubor `ForgeAim/project.godot`; praktický návod je v [README hry](ForgeAim/README.md). Podrobnosti o aktuální implementaci a milnících najdeš také v [průběžné dokumentaci](01-ideovy-plan/dokumentace-kapitoly-1-6.md).
 
 ---
 
